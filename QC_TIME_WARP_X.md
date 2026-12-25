@@ -127,5 +127,13 @@ two seeded ticks lit, year marks 1964–1994. Layout: four cards on the first ro
 A student Chromebook; MP3 playback in the headless run (files verified byte-identical to IX's); the live tracker Sheet (blocked on
 purpose: Mike runs the 99999 trial and deletes the row).
 
-## Go-live
-GOLIVE_SECTION
+## Go-live, 12/25/2026 morning (Pacific)
+- `git init -b main`, one commit `c845e2f` "Time Warp X: Vietnam (1964–1993): five routes, hub, worksheet, research memos, QC record"
+  (214 files), `gh repo create mrjorgensenshistory/Time-Warp-X-Vietnam --public --source=. --remote=origin --push`, Pages enabled by API
+  (legacy build, main / root, `https_enforced`), status `built`.
+- `curl -sI` on the index: 404 at 08:46:32, 08:46:42, 08:46:52, 08:47:02; **200 at 08:47:13**. Then 200 on `kovic.html`,
+  `benavidez.html`, `tinker.html`, `ali.html`, `evans.html`, the worksheet PDF, `hub_theme.mp3`, `images/card_kovic.jpg`, `memes/gump_1.gif`.
+- Full live HEAD check: `165 live assets checked; 165 returned 200; not 200: []` (index, five pages, PDF, three MP3s, 117 photos, 38 GIFs).
+- **No live run and no tracker post was made.** The first real post (Mike's 99999 trial) will create `Tracker — Time Warp X Vietnam
+  (25-26)` in Drive; delete that row before class.
+- Live URL: https://mrjorgensenshistory.github.io/Time-Warp-X-Vietnam/

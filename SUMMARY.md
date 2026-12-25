@@ -100,6 +100,10 @@ Ingraham / the 21-minute jury / the passport from Wikipedia and History.com, the
 - Photos: a handful of CC BY / CC BY-SA files (Kovic 1974 and 1990 frames; Tinker 2014 and 2017; the 1965 SDS flyer CC BY 2.5) carry their
   attribution in `images/CREDITS.md`; Florida Memory 1972 frames are PD with credit required (given).
 
+## Go-live
+Live 12/25/2026 at https://mrjorgensenshistory.github.io/Time-Warp-X-Vietnam/ (first commit `c845e2f`; Pages main / root; all 165
+referenced assets 200). No tracker row exists yet. Full record in `QC_TIME_WARP_X.md`.
+
 ## What is left for Mike
 - **Run the 99999 trial yourself** (Period 4, "Test / Delete Me", 99999) on the live site; that first post creates the sheet
   `Tracker — Time Warp X Vietnam (25-26)` in Drive. **Then delete the 99999 row** before class. Nothing was posted during the build.
